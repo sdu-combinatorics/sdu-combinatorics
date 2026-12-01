@@ -1,5 +1,22 @@
 ### 2026
 
+<div id="news-20261220" class="news-entry" data-expires="2026-12-10T16:00:00+08:00">
+  <h3><span class="news-tag seminar">Seminar</span> Seminar by Andrzej Grzesik on December 10</h3>
+ <p>
+    We are pleased to announce that <a href="https://matinf.uj.edu.pl/en-GB/pracownicy/wizytowka?person_id=Andrzej_Grzesik&utm_source" target="_blank" rel="noopener">Andrzej Grzesik</a> will give a talk on December 10, 2026.
+    The title of his talk is <em>“<a href="abstract.html?id=2620" target="_blank" rel="noopener">Minimum outdegree forcing directed cycles
+</a>”</em>.
+  </p>
+  <p>
+    <strong>Time:</strong> 16:00–17:00 (UTC+8)
+    &nbsp;&nbsp;&nbsp;
+    <strong>Zoom ID:</strong> <a href="https://syddanskuni.zoom.us/j/63278688120?pwd=yMJb3DVFAt3oT5zHuQfw8Uau0CZPrb.1" target="_blank" rel="noopener">632 7868 8120</a>
+    &nbsp;&nbsp;&nbsp;
+    <strong>Password:</strong> SDUCOMB
+  </p>
+</div>
+
+
 <div id="news-20261106" class="news-entry" data-expires="2026-11-06T10:00:00+08:00">
   <h3><span class="news-tag seminar">Seminar</span> Seminar by József Balogh on November 6</h3>
   <p>
