@@ -33,21 +33,6 @@ extremal combinatorics, and discrete mathematics.</p>
             <a href="news.html" class="news-more">More</a>
         </div>
         
- <p>
-    We are pleased to announce that <a href="https://matinf.uj.edu.pl/en-GB/pracownicy/wizytowka?person_id=Andrzej_Grzesik&utm_source" target="_blank" rel="noopener">Andrzej Grzesik</a> will give a talk on December 10, 2026.
-    The title of his talk is <em>“<a href="abstract.html?id=2620" target="_blank" rel="noopener">Minimum outdegree forcing directed cycles
-</a>”</em>.
-  </p>
-  <p>
-    <strong>Time:</strong> 16:00–17:00 (UTC+8)
-   </p>
- <p>
-    <strong>Zoom ID:</strong> <a href="https://syddanskuni.zoom.us/j/63278688120?pwd=yMJb3DVFAt3oT5zHuQfw8Uau0CZPrb.1" target="_blank" rel="noopener">632 7868 8120</a>
-  </p>
-      <p>
-    <strong>Password:</strong> SDUCOMB
-  </p>
-</div>
 
 <div id="home-current-news" class="news-item"></div>
     </div>
