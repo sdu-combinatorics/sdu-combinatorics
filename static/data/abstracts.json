@@ -25,6 +25,13 @@
         }
     ]
 },
+    "2620": {
+    "name": "Andrzej Grzesik",
+    "title": "Minimum outdegree forcing directed cycles",
+    "date": "2026-12-10: 16:00-17:00 (UTC +8)",
+    "abstract": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">A longstanding conjecture of Caccetta and Häggkvist gives, for every integer $k>2$, a minimum outdegree bound that forces an oriented graph to contain a directed cycle of length at most $k$. In this talk, we will sketch a solution to an analogous problem determining, for every sufficiently large $k$, the optimal minimum outdegree that forces an oriented graph to contain a directed cycle of length exactly $k$. This is joint work with Justyna Jaworska and Piotr Kuc.</div>",
+    "bio": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">Andrzej Grzesik is an Associate Professor at Jagiellonian University in Kraków, Poland. He received his PhD from Jagiellonian University in 2015 and held postdoctoral positions at the University of Warsaw and the University of Warwick. His research focuses on extremal graph theory and graph limits, with particular expertise in Turán-type problems and the flag algebra method. He is known for resolving several long-standing open problems, including the Erdős pentagon conjecture from 1984, a conjecture of Erdős, Faudree and Rousseau from 1992, and a conjecture of Lovász from 2008.</div>"
+},
     "2619": {
     "name": "József Balogh (Academy of Hungarian Science)",
     "title": "Maximal independent sets in the middle two layers of the Boolean lattice",
