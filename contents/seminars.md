@@ -48,6 +48,20 @@ No upcoming online talks are scheduled at the moment.
 
   <div class="seminar-content">
     <strong>Title:</strong>
+      <a href="abstract.html?id=2621" target="_blank">A new approach to fractional coloring</a><br />
+       <strong>Speaker:</strong>
+   <a href="https://sites.google.com/view/abhishekdhawan/home" target="_blank" rel="noopener">Abhishek Dhawan</a><br />
+  </div>
+</div>
+
+<div class="seminar-item">
+  <div class="seminar-date">
+    <strong style="font-size: 17px;">December 10</strong>
+    <span style="font-size: 17px;">2026</span>
+  </div>
+
+  <div class="seminar-content">
+    <strong>Title:</strong>
       <a href="abstract.html?id=2620" target="_blank">Minimum outdegree forcing directed cycles</a><br />
        <strong>Speaker:</strong>
    <a href="https://matinf.uj.edu.pl/en-GB/pracownicy/wizytowka?person_id=Andrzej_Grzesik&utm_source" target="_blank" rel="noopener">Andrzej Grzesik</a><br />
