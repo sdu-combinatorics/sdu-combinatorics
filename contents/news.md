@@ -1,20 +1,6 @@
 ### 2026
 
-<div id="news-20261210.0" class="news-entry" data-expires="2026-12-10T10:00:00+08:00">
-  <h3><span class="news-tag seminar">Seminar</span> Seminar by Abhishek Dhawan on December 10</h3>
- <p>
-    We are pleased to announce that <a href="https://sites.google.com/view/abhishekdhawan/?pli=1&authuser=0" target="_blank" rel="noopener">Abhishek Dhawan</a> will give a talk on December 10, 2026.
-    The title of his talk is <em>“<a href="abstract.html?id=2621" target="_blank" rel="noopener">A new approach to fractional coloring
-</a>”</em>.
-  </p>
-  <p>
-    <strong>Time:</strong> 9:00–10:00 (UTC+8)
-    &nbsp;&nbsp;&nbsp;
-    <strong>Zoom ID:</strong> <a href="https://syddanskuni.zoom.us/j/63278688120?pwd=yMJb3DVFAt3oT5zHuQfw8Uau0CZPrb.1" target="_blank" rel="noopener">632 7868 8120</a>
-    &nbsp;&nbsp;&nbsp;
-    <strong>Password:</strong> SDUCOMB
-  </p>
-</div>
+
 
 <div id="news-20261210.1" class="news-entry" data-expires="2026-12-10T17:00:00+08:00">
   <h3><span class="news-tag seminar">Seminar</span> Seminar by Andrzej Grzesik on December 10</h3>
@@ -25,6 +11,22 @@
   </p>
   <p>
     <strong>Time:</strong> 16:00–17:00 (UTC+8)
+    &nbsp;&nbsp;&nbsp;
+    <strong>Zoom ID:</strong> <a href="https://syddanskuni.zoom.us/j/63278688120?pwd=yMJb3DVFAt3oT5zHuQfw8Uau0CZPrb.1" target="_blank" rel="noopener">632 7868 8120</a>
+    &nbsp;&nbsp;&nbsp;
+    <strong>Password:</strong> SDUCOMB
+  </p>
+</div>
+
+<div id="news-20261210.0" class="news-entry" data-expires="2026-12-10T10:00:00+08:00">
+  <h3><span class="news-tag seminar">Seminar</span> Seminar by Abhishek Dhawan on December 10</h3>
+ <p>
+    We are pleased to announce that <a href="https://sites.google.com/view/abhishekdhawan/?pli=1&authuser=0" target="_blank" rel="noopener">Abhishek Dhawan</a> will give a talk on December 10, 2026.
+    The title of his talk is <em>“<a href="abstract.html?id=2621" target="_blank" rel="noopener">A new approach to fractional coloring
+</a>”</em>.
+  </p>
+  <p>
+    <strong>Time:</strong> 9:00–10:00 (UTC+8)
     &nbsp;&nbsp;&nbsp;
     <strong>Zoom ID:</strong> <a href="https://syddanskuni.zoom.us/j/63278688120?pwd=yMJb3DVFAt3oT5zHuQfw8Uau0CZPrb.1" target="_blank" rel="noopener">632 7868 8120</a>
     &nbsp;&nbsp;&nbsp;
