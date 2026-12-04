@@ -25,6 +25,13 @@
         }
     ]
 },
+    "2621": {
+    "name": "Abhishek Dhawan",
+    "title": "A new approach to fractional coloring",
+    "date": "2026-12-10: 9:00-10:00 (UTC +8)",
+    "abstract": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">The fractional chromatic number of a hypergraph $H$, denoted $\\chi_f(H)$, is the minimum $k$ for which there is a probability distribution over the independent sets of $H$ such that a random independent set $I$ drawn from it satisfies $P(v\\in I) \\ge 1/k$ for every vertex $v$. In this talk, we present a new approach to sampling independent sets that is tailored to bounding the fractional chromatic number of $d$-degenerate graphs and hypergraphs. Our main result is that every $d$-degenerate graph $G$ of girth at least $5$ satisfies $\\chi_f(G) \\le (1+o(1))d/\\log d$, which verifies a special case of a recent conjecture of Martinsson and Steiner. We then discuss extensions of this framework to broader classes of graphs and hypergraphs, to fractional coloring with local demands, and to counting independent sets.</div>",
+    "bio": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">Abhishek Dhawan is a postdoctoral researcher in the Department of Mathematics at the University of Illinois Urbana-Champaign. He received his PhD in 2024 from the Georgia Institute of Technology, where he was advised by Anton Bernshteyn and Cheng Mao. Before that, he earned his undergraduate degree at the University of California, Berkeley. His research is at the intersection of combinatorics and theoretical computer science. He uses probabilistic methods to study problems in extremal and probabilistic combinatorics, such as independent sets and colorings of graphs and hypergraphs, and Ramsey theory, as well as the algorithmic implications of these problems. He also studies random instances through the lenses of average-case complexity and statistical inference.</div>"
+},
     "2620": {
     "name": "Andrzej Grzesik",
     "title": "Minimum outdegree forcing directed cycles",
