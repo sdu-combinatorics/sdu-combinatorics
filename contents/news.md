@@ -34,6 +34,22 @@
   </p>
 </div>
 
+<div id="news-20261209" class="news-entry" data-expires="2026-12-9T20:00:00+08:00">
+  <h3><span class="news-tag seminar">Seminar</span> Seminar by Andrey Kupavskii on December 9</h3>
+ <p>
+    We are pleased to announce that <a href="https://kupavskii.com/" target="_blank" rel="noopener">Andrey Kupavskii</a> will give a talk on December 9, 2026.
+    The title of his talk is <em>“<a href="abstract.html?id=2622" target="_blank" rel="noopener">Progress in extremal set theory
+</a>”</em>.
+  </p>
+  <p>
+    <strong>Time:</strong> 19:00–20:00 (UTC+8)
+    &nbsp;&nbsp;&nbsp;
+    <strong>Zoom ID:</strong> <a href="https://syddanskuni.zoom.us/j/63278688120?pwd=yMJb3DVFAt3oT5zHuQfw8Uau0CZPrb.1" target="_blank" rel="noopener">632 7868 8120</a>
+    &nbsp;&nbsp;&nbsp;
+    <strong>Password:</strong> SDUCOMB
+  </p>
+</div>
+
 
 <div id="news-20261106" class="news-entry" data-expires="2026-11-06T10:00:00+08:00">
   <h3><span class="news-tag seminar">Seminar</span> Seminar by József Balogh on November 6</h3>
