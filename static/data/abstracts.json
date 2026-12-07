@@ -25,6 +25,13 @@
         }
     ]
 },
+    "2622": {
+    "name": "Andrey Kupavskii",
+    "title": "Progress in extremal set theory",
+    "date": "2026-12-10: 9:00-10:00 (UTC +8)",
+    "abstract": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">I will cover several developments in extremal set theory that happened over the last several months, mostly focusing on questions related to intersections and matchings.</div>",
+    "bio": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">Andrey Kupavskii is a professor at MIPT, head of the CombGeo laboratory. he works in extremal combinatorics, discrete geometry and parts of TCS. Prior to taking a position at MIPT, he was a postdoc at EPFL, Oxford, IAS Princeton and held a CNRS research position in France.</div>"
+},
     "2621": {
     "name": "Abhishek Dhawan",
     "title": "A new approach to fractional coloring",
