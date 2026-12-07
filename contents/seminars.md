@@ -42,6 +42,21 @@ No upcoming online talks are scheduled at the moment.
 
 <div class="seminar-item">
   <div class="seminar-date">
+    <strong style="font-size: 17px;">December 9</strong>
+    <span style="font-size: 17px;">2026</span>
+  </div>
+
+  <div class="seminar-content">
+    <strong>Title:</strong>
+      <a href="abstract.html?id=2622" target="_blank">Progress in extremal set theory</a><br />
+       <strong>Speaker:</strong>
+   <a href="https://kupavskii.com/" target="_blank" rel="noopener">Andrey Kupavskii</a><br />
+  </div>
+</div>
+
+
+<div class="seminar-item">
+  <div class="seminar-date">
     <strong style="font-size: 17px;">December 10</strong>
     <span style="font-size: 17px;">2026</span>
   </div>
