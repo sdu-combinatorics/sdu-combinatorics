@@ -34,7 +34,7 @@
   </p>
 </div>
 
-<div id="news-20261209" class="news-entry" data-expires="2026-12-9T20:00:00+08:00">
+<div id="news-20261209" class="news-entry" data-expires="2026-12-09T20:00:00+08:00">
   <h3><span class="news-tag seminar">Seminar</span> Seminar by Andrey Kupavskii on December 9</h3>
  <p>
     We are pleased to announce that <a href="https://kupavskii.com/" target="_blank" rel="noopener">Andrey Kupavskii</a> will give a talk on December 9, 2026.
