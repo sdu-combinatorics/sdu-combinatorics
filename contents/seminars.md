@@ -58,12 +58,6 @@ No upcoming online talks are scheduled at the moment.
 
 <div class="seminar-item">
   <div class="seminar-date">
-    <strong style="font-size: 17px;">December 9</strong>
-    <span style="font-size: 17px;">2026</span>
-  </div>
-
-<div class="seminar-item">
-  <div class="seminar-date">
     <strong style="font-size: 17px;">December 10</strong>
     <span style="font-size: 17px;">2026</span>
   </div>
