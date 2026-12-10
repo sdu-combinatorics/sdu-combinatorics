@@ -389,7 +389,7 @@ No upcoming online talks are scheduled at the moment.
 
 ### <a id="2"></a>Upcoming Offline Talks
 
-
+No upcoming offline talks are scheduled at the moment.
 
 ### Previous Offline Talks
 
