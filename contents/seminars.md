@@ -36,9 +36,10 @@ All time in this webpage refers to Beijing Time (GMT+8).
 -----
 
 ### <a id="1"></a>Upcoming Online Talks
-<!--
+
 No upcoming online talks are scheduled at the moment.
--->
+
+### Previous Online Talks
 
 <div class="seminar-item">
   <div class="seminar-date">
@@ -49,12 +50,17 @@ No upcoming online talks are scheduled at the moment.
   <div class="seminar-content">
     <strong>Title:</strong>
       <a href="abstract.html?id=2620" target="_blank">Minimum outdegree forcing directed cycles</a><br />
+        <strong>Video:</strong> <a href="video.html?id=talk-025" target="_blank" rel="noopener">video</a> <br/>
        <strong>Speaker:</strong>
    <a href="https://matinf.uj.edu.pl/en-GB/pracownicy/wizytowka?person_id=Andrzej_Grzesik&utm_source" target="_blank" rel="noopener">Andrzej Grzesik</a><br />
   </div>
 </div>
 
-### Previous Online Talks
+<div class="seminar-item">
+  <div class="seminar-date">
+    <strong style="font-size: 17px;">December 9</strong>
+    <span style="font-size: 17px;">2026</span>
+  </div>
 
 <div class="seminar-item">
   <div class="seminar-date">
