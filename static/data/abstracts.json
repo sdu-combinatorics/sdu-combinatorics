@@ -25,6 +25,13 @@
         }
     ]
 },
+    "2623": {
+        "name": "Mathias Schacht",
+        "title": "Structural results in canonical Ramsey theorems",
+        "date": "2026-12-16: 16:00-17:10 (UTC +8)",
+        "abstract": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">We discuss recent developments concerning structural questions in canonical Ramsey theory. In particular, extending earlier results of Nešetřil and Rödl, we show that for any ordered graph $F$ there exists an ordered graph $G$ and a system $\\mathcal{G}$ of copies of $F$ such that any colouring of the edges of $G$ yields a canonical copy of $F$ from $\\mathcal{G}$ and any two copies from $\\mathcal{G}$ intersect either in a vertex or an edge or not at all. As a consequence this allows us to construct canonical Ramsey graphs $G$ for any given ordered graph $F$ enjoying additional structural properties. In particular, $G$ can have the same clique number and the same odd girth as $F$ (provided it is finite). Moreover, if $F$ is connected, then the copies of $F$ from $\\mathcal{G}$ are not only induced, but their pairs of vertices also have the same distances in $G$ as in $F$. If time permits, we discuss related questions for arithmetic patterns.</div>",
+        "bio": "<div style=\"word-break: normal; overflow-wrap: break-word; hyphens: auto; text-align: justify;\">Mathias Schacht is a Professor in the Department of Mathematics at Universität Hamburg, Germany. He received his Ph.D. from Emory University in 2004. His research focuses on extremal combinatorics, Ramsey theory, probabilistic methods, random structures and theoretical computer science.</div>"
+    },
     "2622": {
     "name": "Andrey Kupavskii",
     "title": "Progress in extremal set theory",
