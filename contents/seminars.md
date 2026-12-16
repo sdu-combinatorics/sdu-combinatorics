@@ -49,7 +49,7 @@ No upcoming online talks are scheduled at the moment.
 
   <div class="seminar-content">
     <strong>Title:</strong>
-      <a href="abstract.html?id=2620" target="_blank">Structural results in canonical Ramsey theorems</a><br />
+      <a href="abstract.html?id=2623" target="_blank">Structural results in canonical Ramsey theorems</a><br />
         <strong>Video:</strong> <a href="video.html?id=talk-026" target="_blank" rel="noopener">video</a> <br/>
        <strong>Speaker:</strong>
    <a href="https://www.math.uni-hamburg.de/en/forschung/bereiche/dm/personen/schacht-mathias.html" target="_blank" rel="noopener">Mathias Schacht</a><br />
