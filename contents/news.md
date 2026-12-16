@@ -1,6 +1,21 @@
 ### 2026
 
 
+<div id="news-20261216" class="news-entry" data-expires="2026-12-16T17:10:00+08:00">
+  <h3><span class="news-tag seminar">Seminar</span> Seminar by Mathias Schacht on December 16</h3>
+  <p>
+    We are pleased to announce that <a href="https://www.math.uni-hamburg.de/en/forschung/bereiche/dm/personen/schacht-mathias.html" target="_blank" rel="noopener">Mathias Schacht</a> will give a talk on December 16, 2026.
+    The title of his talk is <em>“<a href="abstract.html?id=2623" target="_blank" rel="noopener">Structural results in canonical Ramsey theorems</a>”</em>.
+  </p>
+  <p>
+    <strong>Time:</strong> 16:00–17:10 (UTC+8)
+    &nbsp;&nbsp;&nbsp;
+    <strong>Zoom ID:</strong> <a href="https://syddanskuni.zoom.us/j/63278688120?pwd=yMJb3DVFAt3oT5zHuQfw8Uau0CZPrb.1" target="_blank" rel="noopener">632 7868 8120</a>
+    &nbsp;&nbsp;&nbsp;
+    <strong>Password:</strong> SDUCOMB
+  </p>
+</div>
+
 
 <div id="news-20261210.1" class="news-entry" data-expires="2026-12-10T17:00:00+08:00">
   <h3><span class="news-tag seminar">Seminar</span> Seminar by Andrzej Grzesik on December 10</h3>
