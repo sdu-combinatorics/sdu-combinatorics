@@ -407,6 +407,20 @@ No upcoming online talks are scheduled at the moment.
 No upcoming offline talks are scheduled at the moment.
 
 ### Previous Offline Talks
+ 
+<div class="seminar-item">
+  <div class="seminar-date">
+    <strong style="font-size: 17px;">December 18</strong>
+    <span style="font-size: 17px;">2026</span>
+  </div>
+
+  <div class="seminar-content">
+    <strong>Title:</strong>
+      Coalitions in Graphs: Core Concepts &nbsp;&nbsp; <a href="static/assets/img/Hamidreza_Golmohammadi20261218.jpg" target="_blank" rel="noopener">poster</a><br/>
+    <strong>Speaker:</strong>
+      Hamidreza Golmohammadi
+  </div>
+</div>
 
 <div class="seminar-item">
   <div class="seminar-date">
