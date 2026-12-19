@@ -417,8 +417,8 @@ No upcoming offline talks are scheduled at the moment.
   <div class="seminar-content">
     <strong>Title:</strong>
       Coalitions in Graphs: Core Concepts &nbsp;&nbsp; <a href="static/assets/img/Hamidreza_Golmohammadi20261218.jpg" target="_blank" rel="noopener">poster</a><br/>
-    <strong>Speaker:</strong>
-      Hamidreza Golmohammadi
+   <strong>Speaker:</strong>
+  <a href="https://sciact.math.nsc.ru/public/profile/1773/en" target="_blank" rel="noopener">Hamidreza Golmohammadi</a>
   </div>
 </div>
 
